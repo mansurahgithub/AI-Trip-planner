@@ -1,0 +1,48 @@
+[
+  {
+    "session_id": "4bdef6bf-a79e-4b9f-be32-231f7de61e1e",
+    "destination": "Kerala",
+    "source": "Chennai",
+    "travel_type": "family",
+    "budget": 70000,
+    "preferences": {
+      "source": "Chennai",
+      "destination": "Kerala",
+      "start_date": "2026-04-30",
+      "end_date": "2026-05-04",
+      "budget": 70000,
+      "currency": "INR",
+      "hotel_preference": "budget",
+      "food_preference": "local cuisine",
+      "transport_preference": "flight",
+      "places_of_interest": [
+        "nightlife",
+        "food tours",
+        "photography",
+        "wildlife",
+        "wellness"
+      ],
+      "special_requests": "",
+      "validated": true,
+      "trip_duration_days": 5,
+      "budget_per_day": 14000,
+      "budget_category": "mid-range",
+      "enriched_interests": [
+        "nightlife in Kochi",
+        "food tours in Thiruvananthapuram",
+        "wildlife photography in Thekkady",
+        "wellness retreats in Munnar",
+        "street food in Alleppey"
+      ],
+      "key_requirements": [
+        "family-friendly accommodations",
+        "local cuisine experiences",
+        "flight bookings",
+        "transportation between destinations"
+      ],
+      "travel_season": "shoulder",
+      "suggested_focus": "cultural and natural heritage exploration"
+    },
+    "summary": "5-day family trip to Kerala"
+  }
+]
